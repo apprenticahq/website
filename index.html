@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apprentica · Skill training for software engineers</title>
+<meta name="description" content="Drills that turn what you know into what you can do. Coming soon, starting with Python. Try three questions now, from junior to senior.">
+<meta name="theme-color" content="#0D1117">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233DDC97'/%3E%3Cpath d='M8 10l6 6-6 6M17 22h8' fill='none' stroke='%230D1117' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true">&gt;_</span>Apprentica</a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#levels">Levels</a>
+      <button type="button" class="linkish" id="login">Log in</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div class="hero-text">
+      <span class="badge">Coming soon</span>
+      <h1>Drill it until it's a reflex.</h1>
+      <p class="lead">Courses explain a topic, then leave the struggle to you. Apprentica will give software engineers a plan, daily drills and a coach that finds why you keep making the same mistakes.</p>
+      <div class="row actions">
+        <a class="btn" href="#try">Try a drill now</a>
+        <a class="btn ghost" href="#join">Hear when it opens</a>
+      </div>
+    </div>
+
+    <figure class="card sample">
+      <figcaption class="card-head"><span>Example · Decorators</span><span>Coach feedback</span></figcaption>
+<pre><code><b>def</b> <i>retry</i>(times):
+    <b>def</b> <i>wrapper</i>(func):
+        <b>def</b> <i>inner</i>(*args, **kwargs):
+            <b>for</b> _ <b>in</b> range(times):
+                ...</code></pre>
+      <div class="card-body">
+        <strong class="green">Coach</strong>
+        <p>Your retry logic works. You forgot <code class="amber">functools.wraps</code> again, so the function loses its name in logs. That's 4 of your last 5 decorators.</p>
+      </div>
+    </figure>
+  </section>
+
+  <section id="try" class="band">
+    <div class="wrap">
+      <h2>Try a drill right now</h2>
+      <p class="lead">Three Python questions, from junior to senior. No sign-up and no running code. Predict what each one prints.</p>
+      <div class="drill" id="drill">
+        <div class="drill-code">
+          <p id="code-title"></p>
+          <pre tabindex="0" aria-label="Code for this question"><code id="code"></code></pre>
+        </div>
+        <div class="drill-ask">
+          <div class="bars" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div id="ask"><noscript><p>This drill needs JavaScript turned on.</p></noscript></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap compare" aria-label="How Apprentica is different">
+    <div class="box">
+      <h2 class="label">Most prep platforms</h2>
+      <ul><li>Read the explanation</li><li>Solve a few problems</li><li>"Wrong answer"</li><li>Forget it a month later</li></ul>
+    </div>
+    <div class="box ours">
+      <h2 class="label">Apprentica</h2>
+      <ul><li>A plan built from your real level</li><li>Drills from recall up to reflex, then combinations</li><li>"Here's why you keep getting this wrong"</li><li>Reviews timed for just before you'd forget</li></ul>
+    </div>
+  </section>
+
+  <section id="how" class="band">
+    <div class="wrap">
+      <h2>How it will work</h2>
+      <p class="lead">A training loop that adapts to you every day.</p>
+      <ol class="grid">
+        <li class="box"><span class="mono green">01</span><h3>Choose your path</h3><p>Pick a skill and a goal, like Senior Python.</p></li>
+        <li class="box"><span class="mono green">02</span><h3>Take the skill check</h3><p>About 30 minutes to find where you're solid and where the gaps are.</p></li>
+        <li class="box"><span class="mono green">03</span><h3>Train daily</h3><p>Short sessions: a warm-up, a main drill, then something to fix.</p></li>
+        <li class="box"><span class="mono green">04</span><h3>Fix the patterns</h3><p>The coach spots how you make mistakes and drills them until they're strengths.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="levels" class="wrap pad">
+    <h2>From junior to staff</h2>
+    <p class="lead">Python comes first. Each level has to be passed before the next one opens.</p>
+    <ul class="stairs">
+      <li class="box l1"><h3>Junior</h3><strong>Write correct Python</strong><p class="topics mono">copies&nbsp;vs&nbsp;references · recursion · tracebacks&nbsp;…</p></li>
+      <li class="box l2"><h3>Intermediate</h3><strong>Write idiomatic Python</strong><p class="topics mono">decorators · generators · closures · mocking&nbsp;…</p></li>
+      <li class="box l3"><h3>Senior</h3><strong>Ship production Python</strong><p class="topics mono">asyncio · race&nbsp;conditions · the&nbsp;GIL · memory&nbsp;leaks&nbsp;…</p></li>
+      <li class="box l4"><h3>Staff</h3><strong>Decide for whole teams</strong><p class="topics mono">metaclasses · descriptors · CPython&nbsp;internals&nbsp;…</p></li>
+    </ul>
+  </section>
+
+  <section id="join" class="band">
+    <div class="wrap join">
+      <h2>Be there when it opens</h2>
+      <p class="lead">Send us a short email and we'll write back when Apprentica is ready.</p>
+      <div class="row actions">
+        <a class="btn" href="mailto:hello@apprentica.ca?subject=Tell%20me%20when%20Apprentica%20opens">Email us</a>
+      </div>
+      <p class="fine">Or write to <a href="mailto:hello@apprentica.ca?subject=Tell%20me%20when%20Apprentica%20opens">hello@apprentica.ca</a>. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>Apprentica · skill training for software engineers</span>
+  <span class="links"><a href="mailto:hello@apprentica.ca">Contact</a><a href="privacy.html">Privacy</a></span>
+</footer>
+
+<dialog id="soon" aria-labelledby="soon-title">
+  <h2 id="soon-title">Coming soon</h2>
+  <p>Accounts aren't open yet. Send us a short email and we'll tell you when they are.</p>
+  <form method="dialog" class="row">
+    <a class="btn" href="mailto:hello@apprentica.ca?subject=Tell%20me%20when%20Apprentica%20opens">Email us</a>
+    <button class="btn ghost" value="close">Close</button>
+  </form>
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>
